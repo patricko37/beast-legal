@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last Updated:** January 2026
+**Last Updated:** March 2026
 
 ## Agreement to Terms
 
@@ -90,12 +90,51 @@ The App integrates with third-party services including:
 
 Your use of these services is subject to their respective terms and policies.
 
+## Subscriptions and Payments
+
+### Subscription Plans
+
+Beast AI offers the following auto-renewing subscription plans:
+- **Monthly Plan**: $11.99 USD per month
+- **Annual Plan**: $59.99 USD per year (includes a 7-day free trial)
+
+### Billing
+
+Payment is charged to your Apple ID account at confirmation of purchase. All payments are processed by Apple — Beast AI does not directly collect or store your payment information.
+
+### Auto-Renewal
+
+Your subscription automatically renews unless you cancel at least 24 hours before the end of the current billing period. Your account will be charged for renewal within 24 hours prior to the end of the current period at the rate of your selected plan.
+
+### Free Trial
+
+The annual plan includes a 7-day free trial. If you cancel before the trial period ends, you will not be charged. If you do not cancel before the trial ends, your subscription will automatically convert to a paid annual subscription at $59.99 USD per year.
+
+### Cancellation
+
+You may cancel your subscription at any time through your Apple ID account settings. To cancel:
+1. Open **Settings** on your iOS device
+2. Tap your name, then tap **Subscriptions**
+3. Select **Beast AI** and tap **Cancel Subscription**
+
+Alternatively, visit [https://apps.apple.com/account/subscriptions](https://apps.apple.com/account/subscriptions).
+
+Cancellation takes effect at the end of the current billing period. You will continue to have access to premium features until the end of your paid period.
+
+### Refunds
+
+No refunds are provided for any unused portion of the current subscription period. For refund requests, contact Apple Support directly as all billing is managed by Apple.
+
+### Price Changes
+
+We may change subscription prices at any time. Any price change will take effect at the start of the next subscription period following the date of the price change. If you do not agree with a price change, you may cancel your subscription before the change takes effect.
+
 ## Modifications to Service
 
 We reserve the right to:
 - Modify or discontinue features at any time
 - Update these Terms with reasonable notice
-- Change pricing for any future paid features
+- Change subscription pricing with notice to current subscribers
 
 ## Disclaimer of Warranties
 

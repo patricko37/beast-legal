@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last Updated:** January 2026
+**Last Updated:** March 2026
 
 ## Introduction
 
@@ -92,6 +92,17 @@ We use the following third-party services:
 - Privacy Policy: https://openai.com/privacy
 
 We do not sell your personal information to third parties.
+
+## Subscription and Payment Information
+
+Beast AI offers auto-renewing subscription plans processed entirely through Apple's App Store. We do not directly collect or store your payment information — all billing is handled by Apple.
+
+We receive and store the following subscription-related data:
+- Subscription status (active, expired, or cancelled)
+- Product identifier (monthly or annual plan)
+- Original purchase date and expiration date
+
+This information is used solely to manage your access to premium features and is stored securely in our database. For details on how Apple handles your payment information, see [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ## Data Storage and Security
 
